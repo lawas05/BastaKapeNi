@@ -1,0 +1,51 @@
+
+body{
+    background-color:#80471c;
+    font-family: cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main{
+    place-items: center;
+    padding: 30px;
+    background-color:  rgb(207, 123, 12);;  
+    border-radius: 15px ;   
+    width: 300px;
+    box-shadow: 0 4px 10px 5px;
+
+}
+
+h1{
+    margin-top: 0;
+    font-size: 50px;
+    border-bottom: 2px solid black;
+    text-align: center;
+    color:#ffffff;
+    font-family: "Caveat", cursive;   
+}
+
+h2{
+    font-size: 26px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid black;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li:hover{
+    font-size: 20px;
+    padding: 5px;
+    border-bottom: 1px solid;
+    line-height: 20px;
+    background-color: rgb(85, 54, 14);
+    transition: 0.5s ease, color 0.5s ease;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
